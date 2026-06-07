@@ -7,7 +7,7 @@ import logoImg from '../assets/logo.png';
 
 interface LoginFormInputs {
   userId: string;
-  password: 'admin';
+  password: string;
 }
 
 const Login: React.FC = () => {

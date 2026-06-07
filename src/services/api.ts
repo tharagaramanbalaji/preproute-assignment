@@ -86,13 +86,13 @@ if (!import.meta.env.VITE_API_URL) {
       // 1. Auth Login
       if (url.includes('/auth/login') && method === 'post') {
         const { userId, password } = data;
-        if (userId === 'admin' && password === 'admin') {
+        if (userId === 'vedant-admin' && password === 'vedant123') {
           return {
             data: {
               success: true,
               data: {
-                token: 'mock-jwt-token-alex-wando',
-                user: { id: 'usr-1', name: 'Alex Wando', role: 'Admin', avatar: '/avatar.png' }
+                token: 'mock-jwt-token-vedant-admin',
+                user: { id: 'usr-1', name: 'Vedant Admin', role: 'Admin', avatar: '/avatar.png' }
               }
             },
             status: 200,
