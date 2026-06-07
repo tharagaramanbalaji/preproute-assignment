@@ -756,6 +756,107 @@ input, select, textarea {
   border-left-color: var(--danger);
 }
 
+@media (max-width: 1024px) {
+  .page-container {
+    padding: 24px 20px;
+  }
+
+  .search-input-wrapper {
+    min-width: min(100%, 300px);
+  }
+
+  .test-table {
+    min-width: 760px;
+  }
+
+  .table-container {
+    overflow-x: auto;
+  }
+}
+
+@media (max-width: 900px) {
+  .main-content {
+    margin-left: 0;
+    padding-bottom: 76px;
+  }
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    padding-top: 118px;
+  }
+
+  .page-container {
+    padding: 20px 16px;
+  }
+
+  .breadcrumbs {
+    flex-wrap: wrap;
+  }
+
+  .tab-selectors {
+    flex-wrap: wrap;
+  }
+
+  .difficulty-selector {
+    gap: 16px;
+    flex-wrap: wrap;
+    height: auto;
+  }
+
+  .dashboard-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .dashboard-toolbar {
+    align-items: stretch;
+  }
+
+  .search-input-wrapper {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .button-row {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .button-row .btn {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .toast {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    width: auto;
+  }
+}
+
+@media (max-width: 520px) {
+  .page-container {
+    padding: 16px 12px;
+  }
+
+  .login-form-container {
+    padding: 32px 20px;
+    border-radius: 12px;
+  }
+
+  .login-right-panel {
+    padding: 16px;
+  }
+
+  .tab-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
 @keyframes slideIn {
   from {
     transform: translateY(100%) scale(0.9);
