@@ -1,0 +1,6 @@
+question,option1,option2,option3,option4,correct_option,explanation,difficulty,topic,sub_topic
+"What is the capital of France?",Berlin,Madrid,Paris,Rome,3,"Paris is the capital city of France.",easy,Geography,European Capitals
+"Which planet is known as the Red Planet?",Earth,Venus,Mars,Jupiter,option3,"Mars appears red because of iron oxide on its surface.",easy,Astronomy,Planets
+"What is 12 x 8?",88,96,108,112,2,"12 multiplied by 8 equals 96.",easy,Mathematics,Multiplication
+"Who wrote Hamlet?",Charles Dickens,William Shakespeare,Jane Austen,Mark Twain,option 2,"Hamlet was written by William Shakespeare.",medium,Literature,Drama
+"Which gas do plants absorb from the atmosphere?",Oxygen,Nitrogen,Carbon Dioxide,Hydrogen,4,"Plants use carbon dioxide during photosynthesis.",easy,Biology,Photosynthesis
